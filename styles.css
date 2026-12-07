@@ -329,3 +329,44 @@ h2 { margin-bottom: 18px; font-size: clamp(34px, 4vw, 52px); line-height: 1.12; 
   .response-card { padding: 22px 20px; }
   .response-template { grid-template-columns: 1fr; gap: 9px; }
 }
+
+/* Employability analysis from the six local France Travail offers */
+.employability-heading { margin-bottom: 35px; }
+.employability-summary { display: grid; grid-template-columns: 1.15fr .85fr; gap: 35px; align-items: center; margin-bottom: 35px; padding: 22px 25px; background: rgba(255,255,255,.62); border: 1px solid #dfe4dc; }
+.employability-intro { margin: 0; color: #647169; font-size: 12px; line-height: 1.8; }
+.employability-statbar { display: grid; grid-template-columns: repeat(3, 1fr); gap: 11px; }
+.employability-statbar div { min-height: 73px; display: flex; flex-direction: column; justify-content: center; padding: 10px 12px; border-left: 1px solid #cbd6cc; }
+.employability-statbar strong { color: var(--green-deep); font: 600 24px/1.1 var(--display); letter-spacing: -.05em; }
+.employability-statbar span { margin-top: 5px; color: #718078; font-size: 9px; line-height: 1.45; }
+.job-fit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; }
+.job-fit-card { padding: 22px 23px 20px; background: #fff; border: 1px solid #e1e6df; }
+.job-fit-card.fit-close { border-top: 3px solid #5b8c6f; }
+.job-fit-card.fit-bridge { border-top: 3px solid #b39a5d; }
+.job-fit-card.fit-advanced { border-top: 3px solid #7e8d87; }
+.job-fit-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 7px; margin-bottom: 17px; }
+.job-fit-source { color: #748179; font: 400 8px var(--mono); letter-spacing: .035em; }
+.job-fit-level { padding: 4px 7px; border: 1px solid #dce4dc; border-radius: 20px; color: #587261; font-size: 9px; white-space: nowrap; }
+.fit-bridge .job-fit-level { color: #8d733e; border-color: #e6dfcd; }
+.fit-advanced .job-fit-level { color: #6d7b75; border-color: #dce1de; }
+.job-fit-card h3 { margin: 0 0 3px; font: 600 17px/1.35 var(--display); letter-spacing: -.025em; }
+.job-fit-place { margin: 0 0 14px; color: #728078; font-size: 10px; }
+.job-fit-card > p:not(.job-fit-place):not(.job-fit-reading) { margin: 0 0 13px; color: #65726b; font-size: 11px; line-height: 1.75; }
+.job-fit-skills { margin-top: 12px; padding: 11px 12px; background: #f0f3ed; color: #4f6257; font-size: 10px; line-height: 1.65; }
+.job-fit-reading { margin: 12px 0 0; color: #46564d; font-size: 10px; line-height: 1.7; }
+.employability-conclusion { margin-top: 18px; padding: 25px 28px; color: #e6eee7; background: var(--green-deep); }
+.employability-conclusion .mini-label { color: #c8dfa9; }
+.employability-conclusion p { max-width: 980px; margin: 0; font-size: 12px; line-height: 1.8; }
+.employability-conclusion .employability-caveat { margin-top: 13px; color: #afc1b4; font-size: 10px; }
+@media (max-width: 900px) {
+  .employability-summary { grid-template-columns: 1fr; gap: 20px; }
+}
+@media (max-width: 650px) {
+  .employability-summary { gap: 16px; margin-bottom: 23px; padding: 19px; }
+  .employability-statbar { gap: 4px; }
+  .employability-statbar div { padding: 8px; }
+  .employability-statbar strong { font-size: 21px; }
+  .employability-statbar span { font-size: 8px; }
+  .job-fit-grid { grid-template-columns: 1fr; gap: 10px; }
+  .job-fit-card { padding: 20px; }
+  .employability-conclusion { padding: 21px; }
+}
